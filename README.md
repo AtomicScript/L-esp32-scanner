@@ -1,4 +1,4 @@
-# ESP32 Wireless Reconnaissance Scanner
+# ESP32 Recon Scanner
 
 ## Overview
 A passive wireless survey tool built on the ESP32. It observes Wi-Fi probe
@@ -13,7 +13,18 @@ and reports its address and signal strength over serial.
 - NimBLE-Arduino 2.x (h2zero)
 - Partition scheme: *Huge APP (3MB No OTA)* recommended
 
-## Usage
+## Project Structure
+
+Each version is a self-contained Arduino sketch in its own folder. Open the
+`.ino` file of the desired version; the current release is v0.6.
+
+```
+v0.1/esp32_recon_scanner_v0_1/esp32_recon_scanner_v0_1.ino
+...
+v0.6/esp32_recon_scanner_v0_6/esp32_recon_scanner_v0_6.ino
+```
+
+## Usage (v0.6)
 
 Open the serial monitor at 115200 baud and issue a single-character command:
 
